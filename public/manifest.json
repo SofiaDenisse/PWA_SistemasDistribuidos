@@ -1,0 +1,29 @@
+{
+    "background_color": "#ffffff",
+    "categories": ["lifestile", "music"],
+    "description": "Esta es una PWA de prueba para mi codigo de sistemas distribuidos",
+    "dir": "ltr",
+    "display-override": ["standalone", "fullscreen"],
+    "display": "standalone",
+    "icons": [
+        {
+            "src":"gato_64.png",
+            "type": "image/png",
+            "size": "64x64"
+        },
+        {
+            "src":"gato_512.png",
+            "type": "image/png",
+            "size": "512x512"
+        }
+    ],
+
+    "lang":"es-MX",
+    "name": "PWA Sof Test",
+    "orientation": "portrait",
+    "prefer-related-application": false,
+    "scope": "/",
+    "short_name": "PWA_Sof",
+    "start_url": "/",
+    "theme_color": "orange"
+}
